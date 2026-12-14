@@ -2,3 +2,5 @@
 
 /* Profile, search and filter disclosure */
 #filterPanel[hidden]{display:none!important}.filter-toggle{display:block;width:100%;margin-top:8px;padding:7px 10px;background:var(--sub);color:var(--muted);font-size:.82rem}.filter-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+#filterDisclosure>summary{list-style:none;cursor:pointer;text-align:center;border:1px solid var(--line);border-radius:10px;font-weight:650}#filterDisclosure>summary::-webkit-details-marker{display:none}#filterDisclosure .when-open{display:none}#filterDisclosure[open] .when-open{display:inline}#filterDisclosure[open] .when-closed{display:none}
