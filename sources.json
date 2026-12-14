@@ -1,0 +1,58 @@
+[
+  {
+    "id": "korea",
+    "name": "대한민국 정책브리핑",
+    "url": "https://m.korea.kr/news/policyNewsList.do",
+    "auto": true,
+    "note": "자동수집 대상 · 최초 실행 검증 필요"
+  },
+  {
+    "id": "biz",
+    "name": "기업마당",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+    "auto": true,
+    "note": "자동수집 대상 · 최초 실행 검증 필요"
+  },
+  {
+    "id": "baro",
+    "name": "경남바로서비스",
+    "url": "https://baro.gyeongnam.go.kr/baro/service.es?mid=a10202000000",
+    "auto": true,
+    "note": "자동수집 대상 · 최초 실행 검증 필요"
+  },
+  {
+    "id": "changwon",
+    "name": "창원시 전자민원",
+    "url": "https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=selectOfrNotAncmtList&list_gubun=A&subCheck=Y",
+    "auto": true,
+    "note": "시험 수집 · 상세 공고 확인, 목록 접근 미검증"
+  },
+  {
+    "id": "gyeongnam",
+    "name": "경상남도 고시공고",
+    "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&sido=&svp=Y",
+    "auto": true,
+    "note": "시험 수집 대상 · 상세주소 식별 시에만 등록"
+  },
+  {
+    "id": "gov",
+    "name": "정부24 혜택알리미",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/",
+    "auto": true,
+    "note": "시험 수집 대상 · 상세주소 식별 시에만 등록"
+  },
+  {
+    "id": "sbiz",
+    "name": "소상공인24",
+    "url": "https://www.sbiz24.kr/?menu_id=070900",
+    "auto": true,
+    "note": "시험 수집 대상 · 상세주소 식별 시에만 등록"
+  },
+  {
+    "id": "work",
+    "name": "고용24",
+    "url": "https://www.work24.go.kr/cm/main.do?topArea=EBM00",
+    "auto": true,
+    "note": "시험 수집 대상 · 상세주소 식별 시에만 등록"
+  }
+]
