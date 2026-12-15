@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15T20:45:55+09:00",
-  "attempted": "2026-12-15T20:45:55+09:00",
+  "updated": "2026-12-16T08:25:11+09:00",
+  "attempted": "2026-12-16T08:25:11+09:00",
   "logs": {
-    "korea": "2026-12-15T20:45:55+09:00 · 링크 42건 / 확인 20건 / 상세 실패 0건",
-    "biz": "2026-12-15T20:45:55+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
-    "baro": "2026-12-15T20:45:55+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-15T20:45:55+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
-    "gyeongnam": "2026-12-15T20:45:55+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
-    "gov": "2026-12-15T20:45:55+09:00 · 수집 실패: robots.txt 수집 제한",
-    "sbiz": "2026-12-15T20:45:55+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-15T20:45:55+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-16T08:25:11+09:00 · 링크 43건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2026-12-16T08:25:11+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2026-12-16T08:25:11+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-16T08:25:11+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
+    "gyeongnam": "2026-12-16T08:25:11+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
+    "gov": "2026-12-16T08:25:11+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2026-12-16T08:25:11+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-16T08:25:11+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -655,7 +655,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -673,7 +673,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -691,7 +691,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -709,7 +709,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -727,7 +727,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -745,7 +745,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -763,7 +763,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -781,7 +781,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -799,7 +799,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -817,7 +817,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -835,7 +835,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -853,7 +853,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -871,7 +871,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -889,7 +889,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -907,7 +907,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -925,7 +925,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -943,7 +943,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -961,7 +961,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -979,7 +979,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -997,7 +997,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1285,7 +1285,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1303,7 +1303,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1321,7 +1321,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1339,7 +1339,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1348,7 +1348,7 @@
       "id": "korea:148977912",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977912",
-      "title": "전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선 순위동일",
+      "title": "전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선 단계상승 2",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1357,7 +1357,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1375,7 +1375,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1438,7 +1438,7 @@
       "id": "korea:148977963",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977963",
-      "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것\" NEW",
+      "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것\" 2026.12.15 정책브리핑",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1447,7 +1447,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1456,7 +1456,7 @@
       "id": "korea:148977993",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977993",
-      "title": "소방특사경 전담팀 단계적 구성…수사 전문성 높인다 NEW",
+      "title": "소방특사경 전담팀 단계적 구성…수사 전문성 높인다 2026.12.15 소방청",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1465,7 +1465,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1474,7 +1474,7 @@
       "id": "korea:148978001",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978001",
-      "title": "외신이 본 K-컬처…'보는 한류'서 '여행·소비·공부하는 한류'로 단계상승 3",
+      "title": "외신이 본 K-컬처…'보는 한류'서 '여행·소비·공부하는 한류'로 2026.12.15 문화체육관광부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1483,7 +1483,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1501,7 +1501,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1510,7 +1510,7 @@
       "id": "korea:148978003",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978003",
-      "title": "18세 청년 첫 국민연금 보험료 전액 지원…사전신청 10만 명 돌파 단계하락 2",
+      "title": "18세 청년 첫 국민연금 보험료 전액 지원…사전신청 10만 명 돌파 2026.12.15 보건복지부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1519,7 +1519,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1528,7 +1528,7 @@
       "id": "korea:148977984",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977984",
-      "title": "\"이제는 내가 살게\"…월 15만 원 기본소득이 바꾼 옥천의 일상 NEW",
+      "title": "\"이제는 내가 살게\"…월 15만 원 기본소득이 바꾼 옥천의 일상 2026.12.15 정책브리핑",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1537,7 +1537,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1555,7 +1555,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1573,7 +1573,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1591,7 +1591,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1600,7 +1600,7 @@
       "id": "korea:148978010",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978010",
-      "title": "소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 3㎡→2㎡로 완화 2026.12.15 국토교통부",
+      "title": "소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 3㎡→2㎡로 완화 NEW",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1609,7 +1609,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1627,7 +1627,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1636,7 +1636,7 @@
       "id": "korea:148978013",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978013",
-      "title": "2040년까지 온실가스 최대 80% 감축…탈탄소·에너지 대전환 추진 NEW",
+      "title": "2040년까지 온실가스 최대 80% 감축…탈탄소·에너지 대전환 추진 2026.12.15 기후에너지환경부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1645,7 +1645,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1663,7 +1663,7 @@
       "period": "2026.12.15 ~ 2026.12.21",
       "deadline": "2026-12-21",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 또는 이메일 접수 - 접수처 : 태안읍 송암로 522, 먹거리 통합지원센터 2층 태안군 농촌신활력플러스사업 추진단 - 이메일 : taeanplus@naver.com ※ 이메일 접수 후 접수 여부를 유선으로 확인하여야 함",
       "documents": ""
@@ -1681,7 +1681,7 @@
       "period": "2026.12.15 ~ 2026.12.28",
       "deadline": "2026-12-28",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (중소기업 해외전시포털)",
       "documents": ""
@@ -1699,7 +1699,7 @@
       "period": "2026.12.15 ~ 2027.01.04",
       "deadline": "2027-01-04",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 태안군청 수산과 수산기술팀",
       "documents": ""
@@ -1717,7 +1717,7 @@
       "period": "2026.12.14 ~ 2026.12.24",
       "deadline": "2026-12-24",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 청양군청 자치행정과(2F) 인구청년팀",
       "documents": ""
@@ -1735,7 +1735,7 @@
       "period": "2027.01.02 ~ 2027.01.14",
       "deadline": "2027-01-14",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (범부처통합연구지원시스템)",
       "documents": ""
@@ -1753,7 +1753,7 @@
       "period": "2026.12.11 ~ 2026.12.24",
       "deadline": "2026-12-24",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문, 우편 접수 - 접수처 : 포천시 포천로 1612, 포천시보건소 1층 식품위생과 위생정책팀",
       "documents": ""
@@ -1771,7 +1771,7 @@
       "period": "2026.12.14 ~ 2026.12.29",
       "deadline": "2026-12-29",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (전남테크노파크 스마트 과제관리시스템)",
       "documents": ""
@@ -1789,7 +1789,7 @@
       "period": "2027.01.11 ~ 2027.01.22",
       "deadline": "2027-01-22",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 후 우편 또는 방문 접수 - 이메일 : choimr68@krit.re.kr - 접수처 : 국방기술진흥연구소 강원국방벤처센터(강원특별자치도 강원대학교 집현관 201호, 강원국방벤처센터) ※ 작성파일(PDF)은 이메일 제출하고 전화로 확인 요망용량이 15Mb 이상일 경우 접수오류가 발생할 수 있으니 주의바랍니다.",
       "documents": ""
@@ -1807,7 +1807,7 @@
       "period": "2026.12.14 ~ 2027.01.08",
       "deadline": "2027-01-08",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (경상남도 해외마케팅 사업지원시스템)",
       "documents": ""
@@ -1825,7 +1825,7 @@
       "period": "2027.01.05 ~ 2027.01.19",
       "deadline": "2027-01-19",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문, 이메일, 팩스 접수 - 접수처 : (돌산읍, 소라면, 율촌면, 화양면) 관할 농업인상담소 / (기타ㆍ동지역) 농업기술센터 기술보급과 - 이메일 : kty1109@korea.kr - 팩스 : 061-659-5845",
       "documents": ""
@@ -1843,7 +1843,7 @@
       "period": "예산 소진시까지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(소상공인 24 또는 소상공인경영안정바우처.kr) ※ (2부제 운영) 원활한 신청을 위해 2월 9일(월) ~ 10일(화), 2일간은 사업자등록번호 끝자리 기준으로 2부제 운영(홀ㆍ짝제) ※ 2월 11일(수)부터는 사업자등록번호와 관계 없이 자유롭게 신청 가능",
       "documents": ""
@@ -1861,7 +1861,7 @@
       "period": "2026.12.14 ~ 2026.12.28",
       "deadline": "2026-12-28",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 또는 방문 접수 - 접수처 : (30118) 세종시 한누리대로 402 정부세종청사 13동 산업통상부 아주통상과 - 이메일 : hyparkk26@korea.kr ※ 이메일 제출시, 접수확인 회신 메일 반드시 확인",
       "documents": ""
@@ -1879,7 +1879,7 @@
       "period": "2026.12.14 ~ 2026.12.27",
       "deadline": "2026-12-27",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 ※ 아래 (1) 및 (2) 동시 신청 접수 완료해야 함 (1) [중소기업 해외전시포털] 온라인 접수 https://www.smes.go.kr/sme-expo/site/main/business/user/exhibition/list.do (2) [전북특별자치도 수출통합지원시스템] 온라인 접수 https://www.jbexport.or.kr",
       "documents": ""
@@ -1897,7 +1897,7 @@
       "period": "세부사업별 상이",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 또는 이메일 접수 - 접수처 : 광명시청 일자리경제과 소상공인지원팀 (현대테라타워광명 301호) - 이메일 : hyojj0902@korea.kr ※ 이메일 접수 시 메일 제목 및 파일명 ‘사업명_이름’",
       "documents": ""
@@ -1915,9 +1915,45 @@
       "period": "2026.12.14 ~ 2026.12.28",
       "deadline": "2026-12-28",
       "posted": "",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(중소기업해외전시포탈)",
+      "documents": ""
+    },
+    {
+      "id": "korea:148978042",
+      "source": "korea",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978042",
+      "title": "이 대통령, 믹타 정상들과 회동…다자주의·AI 격차 해소 등 협력 강화 NEW",
+      "region": "전국",
+      "agency": "대한민국 정책브리핑",
+      "category": "정책발표",
+      "target": "원문 확인 필요",
+      "benefit": "이재명 대통령은 15일(현지시간) 미국 마이애미에서 주요 20개국(G20) 정상회의 참석을 계기로 믹타(MIKTA) 회원국 정상들과 회동하고, 복합적인 국제사회 위기에 대응하기 위 - 정책브리핑 | 뉴스 | 정책뉴스",
+      "period": "미확인",
+      "deadline": "",
+      "posted": "",
+      "checked": "2026-12-16",
+      "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
+      "method": "",
+      "documents": ""
+    },
+    {
+      "id": "korea:148978043",
+      "source": "korea",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978043",
+      "title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대 NEW",
+      "region": "전국",
+      "agency": "대한민국 정책브리핑",
+      "category": "정책발표",
+      "target": "원문 확인 필요",
+      "benefit": "이재명 대통령은 15일(현지시간) 미국 마이애미에서 마크 카니 캐나다 총리와 정상회담을 갖고 인공지능(AI), 핵심광물, 국방 등 분야에서 전략적·미래지향적 협력을 확대해 나가기로 - 정책브리핑 | 뉴스 | 정책뉴스",
+      "period": "미확인",
+      "deadline": "",
+      "posted": "",
+      "checked": "2026-12-16",
+      "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
+      "method": "",
       "documents": ""
     }
   ]
