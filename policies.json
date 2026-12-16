@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16T19:55:35+09:00",
-  "attempted": "2026-12-16T19:55:35+09:00",
+  "updated": "2026-12-17T07:41:42+09:00",
+  "attempted": "2026-12-17T07:41:42+09:00",
   "logs": {
-    "korea": "2026-12-16T19:55:35+09:00 · 링크 43건 / 확인 20건 / 상세 실패 0건",
-    "biz": "2026-12-16T19:55:35+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
-    "baro": "2026-12-16T19:55:35+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-16T19:55:35+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
-    "gyeongnam": "2026-12-16T19:55:35+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
-    "gov": "2026-12-16T19:55:35+09:00 · 수집 실패: robots.txt 수집 제한",
-    "sbiz": "2026-12-16T19:55:35+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-16T19:55:35+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='m.korea.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.korea.kr', port=443) at 0x7be79ff62330>, 'Connection to m.korea.kr time",
+    "biz": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x7be79e838290>, 'Connection to w",
+    "baro": "2026-12-17T07:41:42+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x7be79e4bcb30>, 'Conne",
+    "gyeongnam": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x7be79e4bc4a0>, 'Conne",
+    "gov": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='plus.gov.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='plus.gov.kr', port=443) at 0x7be79e4a1ee0>, 'Connection to plus.gov.kr t",
+    "sbiz": "2026-12-17T07:41:42+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-17T07:41:42+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -646,7 +646,7 @@
       "id": "baro:441",
       "source": "baro",
       "url": "https://baro.gyeongnam.go.kr/baro/serviceView.es?mid=a10202000000&service_no=441",
-      "title": "접수중 [김해시]전세보증금 반환보증 보증료 지원사업(국비) 2026-01-21 ~ 2026-12-16",
+      "title": "마감 [김해시]전세보증금 반환보증 보증료 지원사업(국비) 2026-01-21 ~ 2026-12-16",
       "region": "경남 김해시",
       "agency": "김해시청 도시관리국 공동주택과",
       "category": "지원사업",
@@ -655,7 +655,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -664,7 +664,7 @@
       "id": "baro:449",
       "source": "baro",
       "url": "https://baro.gyeongnam.go.kr/baro/serviceView.es?mid=a10202000000&service_no=449",
-      "title": "접수중 [산청군]전세보증금 반환보증 보증료 지원사업(국비) 2026-01-30 ~ 2026-12-16",
+      "title": "마감 [산청군]전세보증금 반환보증 보증료 지원사업(국비) 2026-01-30 ~ 2026-12-16",
       "region": "경남 산청군",
       "agency": "산청군청 미래전략담당관",
       "category": "지원사업",
@@ -673,7 +673,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -691,7 +691,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -709,7 +709,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -727,7 +727,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -745,7 +745,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -763,7 +763,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -781,7 +781,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -799,7 +799,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -817,7 +817,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -835,7 +835,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -853,7 +853,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -871,7 +871,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -889,7 +889,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -907,7 +907,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -925,7 +925,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -943,7 +943,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -961,7 +961,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -979,7 +979,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -997,7 +997,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
