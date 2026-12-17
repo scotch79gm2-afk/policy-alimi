@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-17T07:41:42+09:00",
-  "attempted": "2026-12-17T07:41:42+09:00",
+  "updated": "2026-12-17T13:52:21+09:00",
+  "attempted": "2026-12-17T13:52:21+09:00",
   "logs": {
-    "korea": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='m.korea.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.korea.kr', port=443) at 0x7be79ff62330>, 'Connection to m.korea.kr time",
-    "biz": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x7be79e838290>, 'Connection to w",
-    "baro": "2026-12-17T07:41:42+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x7be79e4bcb30>, 'Conne",
-    "gyeongnam": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x7be79e4bc4a0>, 'Conne",
-    "gov": "2026-12-17T07:41:42+09:00 · 수집 실패: HTTPSConnectionPool(host='plus.gov.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='plus.gov.kr', port=443) at 0x7be79e4a1ee0>, 'Connection to plus.gov.kr t",
-    "sbiz": "2026-12-17T07:41:42+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-17T07:41:42+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-17T13:52:21+09:00 · 링크 43건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2026-12-17T13:52:21+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2026-12-17T13:52:21+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-17T13:52:21+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
+    "gyeongnam": "2026-12-17T13:52:21+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
+    "gov": "2026-12-17T13:52:21+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2026-12-17T13:52:21+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-17T13:52:21+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -1555,7 +1555,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1573,7 +1573,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1924,7 +1924,7 @@
       "id": "korea:148978042",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978042",
-      "title": "이 대통령, 믹타 정상들과 회동…다자주의·AI 격차 해소 등 협력 강화 NEW",
+      "title": "이 대통령, 믹타 정상들과 회동…다자주의·AI 격차 해소 등 협력 강화 2026.12.16 정책브리핑",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1933,7 +1933,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1942,7 +1942,7 @@
       "id": "korea:148978043",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978043",
-      "title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대 NEW",
+      "title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대 2026.12.16 정책브리핑",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1951,7 +1951,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1969,7 +1969,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -1978,7 +1978,7 @@
       "id": "korea:148978060",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978060",
-      "title": "이 대통령, 시진핑 주석과 회동…\"한중관계 더 높은 수준으로 발전\" NEW",
+      "title": "이 대통령, 시진핑 주석과 회동…\"한중관계 더 높은 수준으로 발전\" 2026.12.16 정책브리핑",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -1987,7 +1987,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2005,7 +2005,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2014,7 +2014,7 @@
       "id": "korea:148978135",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978135",
-      "title": "교육현장 AI 윤리원칙 개정…학생·교사 등 행동 기준 구체화 단계상승 1",
+      "title": "교육현장 AI 윤리원칙 개정…학생·교사 등 행동 기준 구체화 2026.12.16 교육부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -2023,7 +2023,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2032,7 +2032,7 @@
       "id": "korea:148978159",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978159",
-      "title": "부산항 컨테이너 연간 물동량 '2500만 TEU' 돌파…개항 후 최초",
+      "title": "부산항 컨테이너 연간 물동량 '2500만 TEU' 돌파…개항 후 최초 2026.12.16 해양수산부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -2041,7 +2041,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2050,7 +2050,7 @@
       "id": "korea:148978121",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978121",
-      "title": "2030년까지 바이오 거점 클러스터 최대 5곳 지정…혁신생태계 구축",
+      "title": "2030년까지 바이오 거점 클러스터 최대 5곳 지정…혁신생태계 구축 2026.12.16 관계부처합동",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -2059,7 +2059,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2068,7 +2068,7 @@
       "id": "korea:148978145",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978145",
-      "title": "석탄발전 60기, 2040년까지 모두 폐지…전력수급 맞춰 단계적 전환 NEW",
+      "title": "석탄발전 60기, 2040년까지 모두 폐지…전력수급 맞춰 단계적 전환 2026.12.16 기후에너지환경부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -2077,7 +2077,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2095,7 +2095,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2113,7 +2113,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2131,7 +2131,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2149,7 +2149,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2167,7 +2167,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2185,7 +2185,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2203,7 +2203,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2221,7 +2221,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -2239,7 +2239,7 @@
       "period": "2026.12.15 ~ 2026.12.23",
       "deadline": "2026-12-23",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (yoojy@cistep.re.kr)",
       "documents": ""
@@ -2257,7 +2257,7 @@
       "period": "2026.12.14 ~ 2026.12.18",
       "deadline": "2026-12-18",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 통영시 수산식품산업 거점센터, 2층 관리사무실",
       "documents": ""
@@ -2275,7 +2275,7 @@
       "period": "2026.12.14 ~ 2026.12.21",
       "deadline": "2026-12-21",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 읍ㆍ면사무소",
       "documents": ""
@@ -2293,7 +2293,7 @@
       "period": "2026.12.15 ~ 2027.01.08",
       "deadline": "2027-01-08",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 법인ㆍ농협 소재지 읍ㆍ면사무소 또는 농정과 친환경농업팀",
       "documents": ""
@@ -2311,7 +2311,7 @@
       "period": "2026.12.21 ~ 2026.12.28",
       "deadline": "2026-12-28",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 세종시청 기업지원과(세종시 시청대로 180, 세종우체국 2층)",
       "documents": ""
@@ -2329,7 +2329,7 @@
       "period": "2026.12.15 ~ 2027.01.05",
       "deadline": "2027-01-05",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 법인 소재지 관할 시ㆍ군 마을기업 담당부서(공고문 참조)",
       "documents": ""
@@ -2347,7 +2347,7 @@
       "period": "2027.01.04 ~ 2027.09.17",
       "deadline": "2027-09-17",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 또는 우편 접수 - 접수처 : 조달청 우수제품구매과",
       "documents": ""
@@ -2356,16 +2356,16 @@
       "id": "biz:PBLN_000000000128424",
       "source": "biz",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128424",
-      "title": "2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 수정 공고(FOODEX JAPAN 2027 & 팝업스토어)",
+      "title": "2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 변경 공고(FOODEX JAPAN 2027 & 팝업스토어)",
       "region": "미확인",
-      "agency": "경상남도",
+      "agency": "중소벤처기업부",
       "category": "지원사업",
       "target": "원문 확인 필요",
       "benefit": "(재)진주바이오산업진흥원은 국내 식품 관련 중소기업의 해외시장 진출 및 판로 정착을 위해 2026. 12. 15. 공고한 「2027 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄」 참여기업 모집공고의 일부 내용을 다음과 같이 수정 공고합니다. ☞ 아래 요건을 모두 충족하는 중소기업 -「중소기업기본법」 제2조에 따른 중소기업 - 국내 식품 관련 사업장 및 제품 보유 중소기업 - 주요품목 : 일반식품, 건강식품, 가공식품, 기능성식품 등 ☞ 부스 임차비ㆍ등록비ㆍ장치비 70% 지원, 전시제품 현지 운송비 지원(해상운송, 상온 편도 기준, 기업당 최대 1CBM), 전시회 통역비 50% 지원 - 팝업스토어 운영 지원, 온라인 홍보 지원",
       "period": "2026.12.15 ~ 2026.12.27",
       "deadline": "2026-12-27",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(중소기업 해외전시포털)",
       "documents": ""
@@ -2383,7 +2383,7 @@
       "period": "예산 소진시까지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (행정지원시스템(HRD-NET)) ※ 참여 전, 고용24 홈페이지(www.work24.go.kr)에서 훈련기관 회원가입 및 행정지원 이용승인 후 탄력운영제 참여 신청 가능(사업주훈련-과정관리-(탄력)연간훈련계획서신청)",
       "documents": ""
@@ -2401,7 +2401,7 @@
       "period": "2026.12.15 ~ 2026.12.30",
       "deadline": "2026-12-30",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (aT수출종합지원시스템)",
       "documents": ""
@@ -2419,7 +2419,7 @@
       "period": "2026.12.16 ~ 2026.12.31",
       "deadline": "2026-12-31",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (acs@kised.or.kr)",
       "documents": ""
@@ -2437,7 +2437,7 @@
       "period": "2026.12.14 ~ 2027.02.05",
       "deadline": "2027-02-05",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (무역투자24)",
       "documents": ""
@@ -2455,7 +2455,7 @@
       "period": "예산 소진시까지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (pyj8717717@khidi.or.kr)",
       "documents": ""
@@ -2473,7 +2473,7 @@
       "period": "2026.12.14 ~ 2026.12.24",
       "deadline": "2026-12-24",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문, 이메일, 팩스 접수 - 접수처 : 달서구 학산로 45 달서구청 제1별관 6층 위생과 - 이메일 : ssim219@korea.kr - 팩스 : 053-667-2759 (팩스 신청 시 반드시 유선 연락 바람)",
       "documents": ""
@@ -2491,9 +2491,27 @@
       "period": "2026.12.16 ~ 2026.12.31",
       "deadline": "2026-12-31",
       "posted": "",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "아래 3가지 신청을 모두 완료해야 최종 신청 완료로 간주 ① 온라인 신청 (KOTRA 무역투자24 또는 글로벌 전시포털(GEP)) ② 수행기관 부속서류 이메일 제출 (info@akppe.org) ③ 참가 신청금 납부",
+      "documents": ""
+    },
+    {
+      "id": "korea:148978128",
+      "source": "korea",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978128",
+      "title": "[정책 바로보기] '백년소상공인' 정부 인증 무더기 반납? 2026.12.17 KTV",
+      "region": "전국",
+      "agency": "대한민국 정책브리핑",
+      "category": "정책발표",
+      "target": "원문 확인 필요",
+      "benefit": "김유영 앵커 Q. '백년소상공인' 정부 인증 무더기 반납? 지난해 지정된 백년소공인 중 25.7%가 재지정되지 않았고, 지정되더라도 실질적인 지원 혜택이 부족하다는 지적이 나왔습니 - 정책브리핑 | 뉴스 | 정책뉴스",
+      "period": "미확인",
+      "deadline": "",
+      "posted": "",
+      "checked": "2026-12-17",
+      "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
+      "method": "",
       "documents": ""
     }
   ]
