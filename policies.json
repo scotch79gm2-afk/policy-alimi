@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18T07:41:28+09:00",
-  "attempted": "2026-12-18T07:41:28+09:00",
+  "updated": "2026-12-18T13:53:14+09:00",
+  "attempted": "2026-12-18T13:53:14+09:00",
   "logs": {
-    "korea": "2026-12-18T07:41:28+09:00 · 수집 실패: HTTPSConnectionPool(host='m.korea.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.korea.kr', port=443) at 0x7f2ddf3e2390>, 'Connection to m.korea.kr time",
-    "biz": "2026-12-18T07:41:28+09:00 · 수집 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x7f2ddf22c830>, 'Connection to w",
-    "baro": "2026-12-18T07:41:28+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-18T07:41:28+09:00 · 수집 실패: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x7f2ddef30f80>, 'Conne",
-    "gyeongnam": "2026-12-18T07:41:28+09:00 · 수집 실패: HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x7f2ddef30950>, 'Conne",
-    "gov": "2026-12-18T07:41:28+09:00 · 수집 실패: HTTPSConnectionPool(host='plus.gov.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='plus.gov.kr', port=443) at 0x7f2ddedbe720>, 'Connection to plus.gov.kr t",
-    "sbiz": "2026-12-18T07:41:28+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-18T07:41:28+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-18T13:53:14+09:00 · 수집 실패: HTTPSConnectionPool(host='m.korea.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.korea.kr', port=443) at 0x7fea4360f470>, 'Connection to m.korea.kr time",
+    "biz": "2026-12-18T13:53:14+09:00 · 수집 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x7fea434308c0>, 'Connection to w",
+    "baro": "2026-12-18T13:53:14+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-18T13:53:14+09:00 · 수집 실패: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x7fea431c68d0>, 'Conne",
+    "gyeongnam": "2026-12-18T13:53:14+09:00 · 수집 실패: HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x7fea431c6d20>, 'Conne",
+    "gov": "2026-12-18T13:53:14+09:00 · 수집 실패: HTTPSConnectionPool(host='plus.gov.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='plus.gov.kr', port=443) at 0x7fea431c7290>, 'Connection to plus.gov.kr t",
+    "sbiz": "2026-12-18T13:53:14+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-18T13:53:14+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
