@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-19T13:45:43+09:00",
-  "attempted": "2026-12-19T13:45:43+09:00",
+  "updated": "2026-12-19T19:39:01+09:00",
+  "attempted": "2026-12-19T19:39:01+09:00",
   "logs": {
-    "korea": "2026-12-19T13:45:43+09:00 · 링크 42건 / 확인 20건 / 상세 실패 0건",
-    "biz": "2026-12-19T13:45:43+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
-    "baro": "2026-12-19T13:45:43+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-19T13:45:43+09:00 · 수집 실패: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x7f884bd46ff0>, 'Conne",
-    "gyeongnam": "2026-12-19T13:45:43+09:00 · 수집 실패: HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x7f884cd854c0>, 'Conne",
-    "gov": "2026-12-19T13:45:43+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 307",
-    "sbiz": "2026-12-19T13:45:43+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-19T13:45:43+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-19T19:39:01+09:00 · 링크 43건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2026-12-19T19:39:01+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2026-12-19T19:39:01+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-19T19:39:01+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
+    "gyeongnam": "2026-12-19T19:39:01+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
+    "gov": "2026-12-19T19:39:01+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2026-12-19T19:39:01+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-19T19:39:01+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -3484,6 +3484,24 @@
       "checked": "2026-12-19",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (중소기업 해외전시포털) ※ 서약서 작성 후 스캔본 메일(info@akppe.org)로 제출 ※ 자세한 신청방법 공고문 참조",
+      "documents": ""
+    },
+    {
+      "id": "korea:148978355",
+      "source": "korea",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978355",
+      "title": "한미 정상, 조선협력 의지 재확인…이 대통령 \"핵잠·원자력 협의 가속\" 당부 순위동일",
+      "region": "전국",
+      "agency": "대한민국 정책브리핑",
+      "category": "정책발표",
+      "target": "원문 확인 필요",
+      "benefit": "이재명 대통령과 도널드 트럼프 미국 대통령이 18일(현지시간) 미국 플로리다 팜비치에 위치한 마러라고 리조트에서 열린 한미 정상회담에서 기념촬영을 하고 있다. (공동취재) 2026 - 정책브리핑 | 뉴스 | 정책뉴스",
+      "period": "미확인",
+      "deadline": "",
+      "posted": "",
+      "checked": "2026-12-19",
+      "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
+      "method": "",
       "documents": ""
     }
   ]
