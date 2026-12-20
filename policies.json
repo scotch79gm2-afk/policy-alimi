@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-20T13:45:38+09:00",
-  "attempted": "2026-12-20T13:45:38+09:00",
+  "updated": "2026-12-20T19:39:38+09:00",
+  "attempted": "2026-12-20T19:39:38+09:00",
   "logs": {
-    "korea": "2026-12-20T13:45:38+09:00 · 링크 43건 / 확인 20건 / 상세 실패 0건",
-    "biz": "2026-12-20T13:45:38+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
-    "baro": "2026-12-20T13:45:38+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-20T13:45:38+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
-    "gyeongnam": "2026-12-20T13:45:38+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
-    "gov": "2026-12-20T13:45:38+09:00 · 수집 실패: robots.txt 수집 제한",
-    "sbiz": "2026-12-20T13:45:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-20T13:45:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-20T19:39:38+09:00 · 링크 43건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2026-12-20T19:39:38+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2026-12-20T19:39:38+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-20T19:39:38+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
+    "gyeongnam": "2026-12-20T19:39:38+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
+    "gov": "2026-12-20T19:39:38+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2026-12-20T19:39:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-20T19:39:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
