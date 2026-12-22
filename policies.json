@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-22T19:51:55+09:00",
-  "attempted": "2026-12-22T19:51:55+09:00",
+  "updated": "2026-12-23T07:44:54+09:00",
+  "attempted": "2026-12-23T07:44:54+09:00",
   "logs": {
-    "korea": "2026-12-22T19:51:55+09:00 · 링크 42건 / 확인 20건 / 상세 실패 0건",
-    "biz": "2026-12-22T19:51:55+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
-    "baro": "2026-12-22T19:51:55+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-22T19:51:55+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
-    "gyeongnam": "2026-12-22T19:51:55+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
-    "gov": "2026-12-22T19:51:55+09:00 · 수집 실패: robots.txt 수집 제한",
-    "sbiz": "2026-12-22T19:51:55+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-22T19:51:55+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-23T07:44:54+09:00 · 링크 42건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2026-12-23T07:44:54+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2026-12-23T07:44:54+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-23T07:44:54+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
+    "gyeongnam": "2026-12-23T07:44:54+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 400",
+    "gov": "2026-12-23T07:44:54+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2026-12-23T07:44:54+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-23T07:44:54+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -655,7 +655,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -673,7 +673,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -691,7 +691,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -709,7 +709,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -727,7 +727,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -736,7 +736,7 @@
       "id": "baro:453",
       "source": "baro",
       "url": "https://baro.gyeongnam.go.kr/baro/serviceView.es?mid=a10202000000&service_no=453",
-      "title": "접수중 [창원시]전세보증금 반환보증 보증료 지원사업(국비) 2026-02-02 ~ 2026-12-31",
+      "title": "마감 [창원시]전세보증금 반환보증 보증료 지원사업(국비) 2026-02-02 ~ 2026-12-21",
       "region": "미확인",
       "agency": "○ 창원시청 도시정책국 주택정책과",
       "category": "지원사업",
@@ -745,7 +745,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -763,7 +763,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -781,7 +781,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -799,7 +799,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -817,7 +817,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -835,7 +835,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -853,7 +853,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -871,7 +871,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -889,7 +889,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -907,7 +907,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -925,7 +925,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -943,7 +943,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -961,7 +961,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -979,7 +979,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -997,7 +997,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -3535,7 +3535,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -3553,7 +3553,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -3562,7 +3562,7 @@
       "id": "korea:148978417",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978417",
-      "title": "내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 NEW",
+      "title": "내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 2026.12.21 농림축산식품부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -3571,7 +3571,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -3589,7 +3589,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -3733,7 +3733,7 @@
       "period": "2026.12.21 ~ 2027.01.06",
       "deadline": "2027-01-06",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(안전보건공단 K2B) ※ 자세한 신청방법 공고문 참조",
       "documents": ""
@@ -3751,7 +3751,7 @@
       "period": "2026.12.16 ~ 2026.12.30",
       "deadline": "2026-12-30",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (dapone@nowon.go.kr) ※ 이메일 제목은 \"청년가게_성명\"으로 발송 (예 : 청년가게_김노원)",
       "documents": ""
@@ -4003,7 +4003,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4021,7 +4021,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4030,7 +4030,7 @@
       "id": "korea:148978508",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978508",
-      "title": "2030년까지 광역교통망에 149조 원 투입…지방권 대폭 늘려 순위동일",
+      "title": "2030년까지 광역교통망에 149조 원 투입…지방권 대폭 늘려 2026.12.22 국토교통부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4039,7 +4039,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4057,7 +4057,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4066,7 +4066,7 @@
       "id": "korea:148978530",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978530",
-      "title": "이 대통령 \"새해 국정, '체감 민생' 중심으로 전면 전환해야\" 단계상승 1",
+      "title": "이 대통령 \"새해 국정, '체감 민생' 중심으로 전면 전환해야\" 2026.12.22 정책브리핑",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4075,7 +4075,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4093,7 +4093,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4111,7 +4111,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4129,7 +4129,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4147,7 +4147,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4165,7 +4165,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4183,7 +4183,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4201,7 +4201,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4219,7 +4219,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4237,7 +4237,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4255,7 +4255,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4264,7 +4264,7 @@
       "id": "korea:148978482",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978482",
-      "title": "내년 민생에 50조 원 투입…소득·금융·주거 '3대 프로젝트' 추진 순위동일",
+      "title": "내년 민생에 50조 원 투입…소득·금융·주거 '3대 프로젝트' 추진 단계상승 1",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4273,7 +4273,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4291,7 +4291,7 @@
       "period": "2026.12.21 ~ 2027.01.07",
       "deadline": "2027-01-07",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (ssss1567@khidi.or.kr)",
       "documents": ""
@@ -4309,7 +4309,7 @@
       "period": "2026.12.17 ~ 2026.12.27",
       "deadline": "2026-12-27",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 - 두 시스템에서 해당 사업 공고 확인 후 온라인 신청 ㆍ 전북특별자치도 수출통합지원시스템 : https://jbexport.or.kr ㆍ 중소기업 해외전시포털 : https://www.smes.go.kr/sme-expo",
       "documents": ""
@@ -4327,7 +4327,7 @@
       "period": "2027.01.04 ~ 2027.01.29",
       "deadline": "2027-01-29",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 주소지 및 사업장 소재지 관할 구청, 읍ㆍ면ㆍ동 행정복지센터 접수 ※ 구청 및 읍ㆍ면ㆍ동 행정복지센터에 구비서류 비치",
       "documents": ""
@@ -4345,7 +4345,7 @@
       "period": "2027.01.25 ~ 2027.02.12",
       "deadline": "2027-02-12",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문ㆍ우편, 온라인 접수 - 접수처 : 대구광역시 동구 동촌로 42길 69 대구광역시농업기술센터 원예작물팀 - 온라인 : 대구광역시 홈페이지 ‘공모/모집’",
       "documents": ""
@@ -4363,7 +4363,7 @@
       "period": "2027.01.25 ~ 2027.02.12",
       "deadline": "2027-02-12",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 대구광역시농업기술센터 환경농업팀",
       "documents": ""
@@ -4381,7 +4381,7 @@
       "period": "2027.01.04 ~ 2027.01.20",
       "deadline": "2027-01-20",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(범부처통합연구지원시스템(IRIS)) ※ 자세한 신청방법 공고문 참조",
       "documents": ""
@@ -4399,7 +4399,7 @@
       "period": "2027.01.25 ~ 2027.02.12",
       "deadline": "2027-02-12",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 또는 온라인 접수 - 접수처 : 대구광역시 동구 동촌로42길 69 대구광역시농업기술센터 농촌자원팀 - 온라인 : 대구광역시 공모ㆍ모집 신청 게시판 ‘2027년 농업기술센터 농촌자원분야 시범사업 공고’ 클릭 후 공모 신청",
       "documents": ""
@@ -4417,7 +4417,7 @@
       "period": "2026.12.28 ~ 2027.01.10",
       "deadline": "2027-01-10",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (경상남도 해외마케팅 사업지원시스템)",
       "documents": ""
@@ -4435,7 +4435,7 @@
       "period": "2026.12.21 ~ 2027.01.18",
       "deadline": "2027-01-18",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(IP-R&D 사업관리시스템)",
       "documents": ""
@@ -4453,7 +4453,7 @@
       "period": "2027.01.04 ~ 2027.06.30",
       "deadline": "2027-06-30",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (한국경영혁신중소기업협회)",
       "documents": ""
@@ -4471,7 +4471,7 @@
       "period": "2026.12.29 ~ 2027.01.13",
       "deadline": "2027-01-13",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(K-Startup)",
       "documents": ""
@@ -4489,7 +4489,7 @@
       "period": "2026.12.21 ~ 2027.01.08",
       "deadline": "2027-01-08",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "아래 3가지 신청을 모두 완료해야 최종 신청 완료로 간주 함. 1) GEP 온라인 참가 및 무역투자24 홈페이지 참가 신청 완료. - 온라인 참가신청시 첨부한 모든 서류를 이메일로 제출(한국뷰티산업무역협회 kobitakorea@naver.com) 2) buyKOREA 온라인 상품정보 등록/갱신 (사업신청일 기준 최신 상품정보로 신규 등록 또는 갱신 필수) 3) (사)한국뷰티산업무역협회 계좌 신청기간 내에 참가 신청금 납부 (1.8 18:00 마감) ※ 자세한 신청방법 및 유의사항 공고문 참조",
       "documents": ""
@@ -4507,7 +4507,7 @@
       "period": "2027.01.11 ~ 2027.01.22",
       "deadline": "2027-01-22",
       "posted": "",
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(중소기업기수개발사업 종합관리시스템) ※ 자세한 신청방법 공고문 참조",
       "documents": ""
