@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23T19:52:38+09:00",
-  "attempted": "2026-12-23T19:52:38+09:00",
+  "updated": "2026-12-24T07:45:13+09:00",
+  "attempted": "2026-12-24T07:45:13+09:00",
   "logs": {
-    "korea": "2026-12-23T19:52:38+09:00 · 링크 43건 / 확인 20건 / 상세 실패 0건",
-    "biz": "2026-12-23T19:52:38+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
-    "baro": "2026-12-23T19:52:38+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-23T19:52:38+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
-    "gyeongnam": "2026-12-23T19:52:38+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 400",
-    "gov": "2026-12-23T19:52:38+09:00 · 수집 실패: robots.txt 수집 제한",
-    "sbiz": "2026-12-23T19:52:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-23T19:52:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-24T07:45:13+09:00 · 링크 42건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2026-12-24T07:45:13+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2026-12-24T07:45:13+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-24T07:45:13+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
+    "gyeongnam": "2026-12-24T07:45:13+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
+    "gov": "2026-12-24T07:45:13+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2026-12-24T07:45:13+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-24T07:45:13+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -655,7 +655,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -673,7 +673,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -691,7 +691,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -709,7 +709,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -727,7 +727,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -745,7 +745,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -763,7 +763,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -781,7 +781,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -799,7 +799,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -817,7 +817,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -835,7 +835,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -853,7 +853,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -871,7 +871,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -889,7 +889,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -907,7 +907,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -925,7 +925,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -943,7 +943,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -961,7 +961,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -979,7 +979,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -997,7 +997,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4003,7 +4003,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4021,7 +4021,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4039,7 +4039,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4057,7 +4057,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4075,7 +4075,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4093,7 +4093,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4111,7 +4111,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4129,7 +4129,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4516,7 +4516,7 @@
       "id": "korea:148978646",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978646",
-      "title": "중소기업 취업 청년, 5년 간 소득세 90% 감면…연 200만 원 한도",
+      "title": "중소기업 취업 청년, 5년 간 소득세 90% 감면…연 200만 원 한도 2026.12.23 국세청",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4525,7 +4525,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4534,7 +4534,7 @@
       "id": "korea:148978652",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978652",
-      "title": "'안전일터 포상금' 내년 시행…고위·중대 위반 신고 500만 원 NEW",
+      "title": "'안전일터 포상금' 내년 시행…고위·중대 위반 신고 500만 원 2026.12.23 고용노동부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4543,7 +4543,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4561,7 +4561,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4579,7 +4579,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4597,7 +4597,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4606,7 +4606,7 @@
       "id": "korea:148978635",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978635",
-      "title": "내년 창업지원 예산 4조 6943억 원 '역대 최대'…올해보다 35.5%↑ 2026.12.23 중소벤처기업부",
+      "title": "내년 창업지원 예산 4조 6943억 원 '역대 최대'…올해보다 35.5%↑ 단계하락 1",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4615,7 +4615,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4624,7 +4624,7 @@
       "id": "korea:148978640",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978640",
-      "title": "내년 전통시장 온누리상품권 소비혜택 확대…명절엔 15% 할인 2026.12.23 중소벤처기업부",
+      "title": "내년 전통시장 온누리상품권 소비혜택 확대…명절엔 15% 할인 NEW",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4633,7 +4633,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4651,7 +4651,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4669,7 +4669,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4687,7 +4687,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4705,7 +4705,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4723,7 +4723,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4741,7 +4741,7 @@
       "period": "2026.12.23 ~ 2026.12.28",
       "deadline": "2026-12-28",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (ax@helloworldlabs.kr)",
       "documents": ""
@@ -4759,7 +4759,7 @@
       "period": "예산 소진시까지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (gyef@gyef.or.kr)",
       "documents": ""
@@ -4777,7 +4777,7 @@
       "period": "예산 소진시까지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 대구신용보증재단 기업성장지원센터 및 관할영업점 ※ 공고문 참조",
       "documents": ""
@@ -4795,7 +4795,7 @@
       "period": "연중 수시 접수",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : NH농협은행 군포시지부 및 관내지점 - NH농협은행 군포시지부 : 군포시 산본로 323번길 16-5, 2층(산본동, 농협건물)",
       "documents": ""
@@ -4813,7 +4813,7 @@
       "period": "2026.11.17 ~ 2027.01.22",
       "deadline": "2027-01-22",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "포상 분야별 접수처 상이 (정보통신 분야) 우편, 이메일, 온라인 접수 - 접수처 : (03925) 서울 마포구 월드컵북로 396, 상암동 누리꿈스퀘어 R&D타워 903호 한국정보방송통신대연합 - 온라인 : ICT 대연합 시상 접수프로그램 신청 홈페이지 - 이메일 : ict@kfict.or.kr (정보문화 분야) 이메일, 우편 접수 - 접수처 : (41068) 대구광역시 동구 첨단로 53 한국지능정보사회진흥원 디지털포용문화팀 - 이메일 : dcp2@nia.or.kr ※ 온라인 신청기간 정보통신 분야 문의처에 문의",
       "documents": ""
@@ -4831,7 +4831,7 @@
       "period": "추후 공지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "※ 사업별 상이하므로 자세한 신청방법 공고문 참조",
       "documents": ""
@@ -4849,7 +4849,7 @@
       "period": "2026.12.22 ~ 2027.01.11",
       "deadline": "2027-01-11",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (도공기술마켓)",
       "documents": ""
@@ -4867,7 +4867,7 @@
       "period": "추후 공지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "※ 사업별 신청방법 상이하므로 공고문 참조",
       "documents": ""
@@ -4885,7 +4885,7 @@
       "period": "2026.12.22 ~ 2027.01.22",
       "deadline": "2027-01-22",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수(internship@kcdf.kr)",
       "documents": ""
@@ -4903,7 +4903,7 @@
       "period": "2026.12.22 ~ 2027.01.21",
       "deadline": "2027-01-21",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 시군별 농촌융복합산업화 지원 담당부서",
       "documents": ""
@@ -4921,7 +4921,7 @@
       "period": "예산 소진시까지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (중소벤처기업진흥공단 누리집)",
       "documents": ""
@@ -4939,7 +4939,7 @@
       "period": "예산 소진시까지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "유선, 이메일, 온라인 접수 - 유선 : 0502-6683-3111 - 이메일 : fdcrewhh@naver.com - 온라인：네이버폼",
       "documents": ""
@@ -4957,7 +4957,7 @@
       "period": "2026.12.22 ~ 2027.01.13",
       "deadline": "2027-01-13",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(용인기업지원시스템)",
       "documents": ""
@@ -4975,7 +4975,7 @@
       "period": "2026.12.21 ~ 2027.01.06",
       "deadline": "2027-01-06",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 읍ㆍ면사무소",
       "documents": ""
@@ -4993,7 +4993,7 @@
       "period": "2026.12.21 ~ 2027.01.06",
       "deadline": "2027-01-06",
       "posted": "",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 접수 - 접수처 : 읍ㆍ면사무소",
       "documents": ""
