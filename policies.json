@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-25T07:48:36+09:00",
-  "attempted": "2026-12-25T07:48:36+09:00",
+  "updated": "2026-12-25T13:59:38+09:00",
+  "attempted": "2026-12-25T13:59:38+09:00",
   "logs": {
-    "korea": "2026-12-25T07:48:36+09:00 · 수집 실패: HTTPSConnectionPool(host='m.korea.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.korea.kr', port=443) at 0x7f554397b4a0>, 'Connection to m.korea.kr time",
-    "biz": "2026-12-25T07:48:36+09:00 · 수집 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x7f55422c6210>, 'Connection to w",
-    "baro": "2026-12-25T07:48:36+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-25T07:48:36+09:00 · 수집 실패: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x7f5541fc6150>, 'Conne",
-    "gyeongnam": "2026-12-25T07:48:36+09:00 · 수집 실패: HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x7f5541f52b70>, 'Conne",
-    "gov": "2026-12-25T07:48:36+09:00 · 수집 실패: HTTPSConnectionPool(host='plus.gov.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='plus.gov.kr', port=443) at 0x7f5541fc6660>, 'Connection to plus.gov.kr t",
-    "sbiz": "2026-12-25T07:48:36+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-25T07:48:36+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-25T13:59:38+09:00 · 링크 43건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2026-12-25T13:59:38+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2026-12-25T13:59:38+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-25T13:59:38+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
+    "gyeongnam": "2026-12-25T13:59:38+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 302",
+    "gov": "2026-12-25T13:59:38+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2026-12-25T13:59:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2026-12-25T13:59:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -4525,7 +4525,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4543,7 +4543,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4561,7 +4561,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4579,7 +4579,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4597,7 +4597,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4606,7 +4606,7 @@
       "id": "korea:148978635",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978635",
-      "title": "내년 창업지원 예산 4조 6943억 원 '역대 최대'…올해보다 35.5%↑ 단계하락 1",
+      "title": "내년 창업지원 예산 4조 6943억 원 '역대 최대'…올해보다 35.5%↑ 단계하락 3",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4615,7 +4615,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4624,7 +4624,7 @@
       "id": "korea:148978640",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978640",
-      "title": "내년 전통시장 온누리상품권 소비혜택 확대…명절엔 15% 할인 NEW",
+      "title": "내년 전통시장 온누리상품권 소비혜택 확대…명절엔 15% 할인 단계하락 1",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4633,7 +4633,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4651,7 +4651,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -4669,7 +4669,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5011,7 +5011,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5029,7 +5029,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5047,7 +5047,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5065,7 +5065,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5074,7 +5074,7 @@
       "id": "korea:148978756",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978756",
-      "title": "이 대통령 \"공공기관 지방 이전, 국토 대전환 뒷받침하는 핵심 정책\" 순위동일",
+      "title": "이 대통령 \"공공기관 지방 이전, 국토 대전환 뒷받침하는 핵심 정책\" 2026.12.24 정책브리핑",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5083,7 +5083,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5101,7 +5101,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5119,7 +5119,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5128,7 +5128,7 @@
       "id": "korea:148978735",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978735",
-      "title": "아동·청소년 '잊힐 권리' 법제화…부모가 올린 자녀 사진도 삭제 지원 2026.12.24 개인정보보호위원회",
+      "title": "아동·청소년 '잊힐 권리' 법제화…부모가 올린 자녀 사진도 삭제 지원 순위동일",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5137,7 +5137,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5146,7 +5146,7 @@
       "id": "korea:148978737",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978737",
-      "title": "피치, 한국 신용 'AA-, 안정적' 유지…내년 성장률 3.7% 전망 NEW",
+      "title": "피치, 한국 신용 'AA-, 안정적' 유지…내년 성장률 3.7% 전망 2026.12.24 재정경제부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5155,7 +5155,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5173,7 +5173,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5191,7 +5191,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5209,7 +5209,7 @@
       "period": "2027.02.10 ~ 2027.02.22",
       "deadline": "2027-02-22",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(한국에너지공단)",
       "documents": ""
@@ -5227,7 +5227,7 @@
       "period": "2026.12.21 ~ 2027.01.03",
       "deadline": "2027-01-03",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (캐치시큐 폼)",
       "documents": ""
@@ -5245,7 +5245,7 @@
       "period": "2026.12.23 ~ 2027.01.06",
       "deadline": "2027-01-06",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (jhssong@kriss.re.kr, jihyeon@kriss.re.kr)",
       "documents": ""
@@ -5263,7 +5263,7 @@
       "period": "2026.12.23 ~ 2027.01.18",
       "deadline": "2027-01-18",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (growyouth@sdm.go.kr) ※ 이메일 제목(지정양식) : [성명(또는 기업명)] 신촌 청년푸드스토어 입점 신청 ※ 이메일 제출 후 전화로 접수 확인 필수 (02-330-6747)",
       "documents": ""
@@ -5281,7 +5281,7 @@
       "period": "2026.12.23 ~ 2027.01.12",
       "deadline": "2027-01-12",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "아래 3가지 절차를 모두 완료해야 최종 신청 완료로 간주 ① 온라인 신청(KOTRA 무역투자24(www.kotra.or.kr) 또는 글로벌전시플랫폼(www.gep.or.kr)) ② 신청서류 이메일 제출(㈜코이코 serena12@thekoeco.com) ③ 참가 신청금 납부",
       "documents": ""
@@ -5299,7 +5299,7 @@
       "period": "2026.12.21 ~ 2027.01.06",
       "deadline": "2027-01-06",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(안전보건공단 K2B) ※ 자세한 신청방법 공고문 참조",
       "documents": ""
@@ -5317,7 +5317,7 @@
       "period": "2026.12.23 ~ 2027.01.04",
       "deadline": "2027-01-04",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 후 신청금 납부 ※ 아래 두 웹페이지 모두 신청 필수 ① 주관기관(KOMEA) 홈페이지 신청 : www.komea.kr ② 지원기관(중소기업중앙회) 홈페이지 신청 : www.sme-expo.go.kr ※ 자세한 신청방법 공고문 참조",
       "documents": ""
@@ -5335,7 +5335,7 @@
       "period": "2026.12.23 ~ 2027.01.11",
       "deadline": "2027-01-11",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수(monicakr00@seoul.go.kr)",
       "documents": ""
@@ -5353,7 +5353,7 @@
       "period": "2026.12.23 ~ 2027.03.01",
       "deadline": "2027-03-01",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(구글폼)",
       "documents": ""
@@ -5371,7 +5371,7 @@
       "period": "2026.12.23 ~ 2027.01.13",
       "deadline": "2027-01-13",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (구글폼)",
       "documents": ""
@@ -5389,7 +5389,7 @@
       "period": "2026.12.10 ~ 2027.01.04",
       "deadline": "2027-01-04",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (중소기업 해외전시포털)",
       "documents": ""
@@ -5407,7 +5407,7 @@
       "period": "추후 공지",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "※ 사업별 별도 공고예정",
       "documents": ""
@@ -5425,7 +5425,7 @@
       "period": "2026.12.23 ~ 2027.01.06",
       "deadline": "2027-01-06",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (pander27@ctp.or.kr)",
       "documents": ""
@@ -5443,7 +5443,7 @@
       "period": "2026.12.23 ~ 2026.12.28",
       "deadline": "2026-12-28",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (충청남도 온라인수출지원시스템)",
       "documents": ""
@@ -5461,7 +5461,7 @@
       "period": "2026.12.07 ~ 2027.01.06",
       "deadline": "2027-01-06",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(스마트공장 사업관리 시스템)",
       "documents": ""
