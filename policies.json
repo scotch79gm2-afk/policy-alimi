@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30T07:41:14+09:00",
-  "attempted": "2026-12-30T07:41:14+09:00",
+  "updated": "2026-12-30T14:00:04+09:00",
+  "attempted": "2026-12-30T14:00:04+09:00",
   "logs": {
-    "korea": "2026-12-30T07:41:14+09:00 · 수집 실패: HTTPSConnectionPool(host='m.korea.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='m.korea.kr', port=443) at 0x7fee7096ca70>, 'Connection to m.korea.kr time",
-    "biz": "2026-12-30T07:41:14+09:00 · 수집 실패: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizinfo.go.kr', port=443) at 0x7fee6eebacf0>, 'Connection to w",
-    "baro": "2026-12-30T07:41:14+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
-    "changwon": "2026-12-30T07:41:14+09:00 · 수집 실패: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x7fee6eb230b0>, 'Conne",
-    "gyeongnam": "2026-12-30T07:41:14+09:00 · 수집 실패: HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x7fee6eb22e10>, 'Conne",
-    "gov": "2026-12-30T07:41:14+09:00 · 수집 실패: HTTPSConnectionPool(host='plus.gov.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='plus.gov.kr', port=443) at 0x7fee6eb22870>, 'Connection to plus.gov.kr t",
-    "sbiz": "2026-12-30T07:41:14+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2026-12-30T07:41:14+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2026-12-30T14:00:04+09:00 · 링크 42건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2026-12-30T14:00:04+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2026-12-30T14:00:04+09:00 · 링크 24건 / 확인 20건 / 상세 실패 0건",
+    "changwon": "2026-12-30T14:00:04+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
+    "gyeongnam": "2026-12-30T14:00:04+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 400",
+    "gov": "2026-12-30T14:00:04+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2026-12-30T14:00:04+09:00 · 수집 실패: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "work": "2026-12-30T14:00:04+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -4696,7 +4696,7 @@
       "id": "korea:148978617",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978617",
-      "title": "공공기관 174곳 지방이전…내년 하반기부터 혁신도시·세종으로 순위동일",
+      "title": "공공기관 174곳 지방이전…내년 하반기부터 혁신도시·세종으로",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -4705,7 +4705,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-24",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5470,7 +5470,7 @@
       "id": "korea:148978839",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978839",
-      "title": "온라인 쇼핑몰 구매취소·회원탈퇴 방해 행위 판단기준 구체화 단계상승 3",
+      "title": "온라인 쇼핑몰 구매취소·회원탈퇴 방해 행위 판단기준 구체화 NEW",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5479,7 +5479,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5488,7 +5488,7 @@
       "id": "korea:148978858",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978858",
-      "title": "중소조선사 경쟁력 강화…내년 선수금환급보증 1조 원 이상으로 확대 NEW",
+      "title": "중소조선사 경쟁력 강화…내년 선수금환급보증 1조 원 이상으로 확대 2026.12.28 산업통상부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5497,7 +5497,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5506,7 +5506,7 @@
       "id": "korea:148978841",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978841",
-      "title": "내년부터 공동주택 종이팩 분리 배출…헹구고 바로 배출하면 끝! 단계상승 2",
+      "title": "내년부터 공동주택 종이팩 분리 배출…헹구고 바로 배출하면 끝! 2026.12.28 기후에너지환경부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5515,7 +5515,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5533,7 +5533,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5542,7 +5542,7 @@
       "id": "korea:148978843",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978843",
-      "title": "내년 내일배움카드 AI 직업훈련 대폭 확대…비수도권 지원 강화 순위동일",
+      "title": "내년 내일배움카드 AI 직업훈련 대폭 확대…비수도권 지원 강화 NEW",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5551,7 +5551,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5569,7 +5569,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5920,7 +5920,7 @@
       "id": "korea:148978957",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978957",
-      "title": "담합 조사 개시 후 1순위로 자진 신고해도 과징금 25% 내야",
+      "title": "담합 조사 개시 후 1순위로 자진 신고해도 과징금 25% 내야 2026.12.29 공정거래위원회",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5929,7 +5929,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5938,7 +5938,7 @@
       "id": "korea:148978941",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978941",
-      "title": "살던 곳에서 의료·요양·돌봄 함께…2030년까지 113만 명 지원 2026.12.29 보건복지부",
+      "title": "살던 곳에서 의료·요양·돌봄 함께…2030년까지 113만 명 지원 NEW",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -5947,7 +5947,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5965,7 +5965,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -5983,7 +5983,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6001,7 +6001,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6019,7 +6019,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6037,7 +6037,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6046,7 +6046,7 @@
       "id": "korea:148978925",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978925",
-      "title": "철도 투자 10년간 230.5조 원 '역대 최대'…지방 광역급행망 확충 순위동일",
+      "title": "철도 투자 10년간 230.5조 원 '역대 최대'…지방 광역급행망 확충 2026.12.29 국토교통부",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -6055,7 +6055,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6064,7 +6064,7 @@
       "id": "korea:148978926",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978926",
-      "title": "직장인 세부담 줄인다…소득세 과표구간 상향·식대 비과세 확대 순위동일",
+      "title": "직장인 세부담 줄인다…소득세 과표구간 상향·식대 비과세 확대 단계하락 1",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -6073,7 +6073,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6091,7 +6091,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6100,7 +6100,7 @@
       "id": "korea:148978913",
       "source": "korea",
       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978913",
-      "title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역량 총집중\" 단계하락 2",
+      "title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역량 총집중\" 2026.12.29 정책브리핑",
       "region": "전국",
       "agency": "대한민국 정책브리핑",
       "category": "정책발표",
@@ -6109,7 +6109,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6127,7 +6127,7 @@
       "period": "미확인",
       "deadline": "",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "",
       "documents": ""
@@ -6145,7 +6145,7 @@
       "period": "2026.12.29 ~ 2027.01.18",
       "deadline": "2027-01-18",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (smart@kosmes.or.kr) ※ 접수 마감시까지 도착한 서류에 한하여 접수하며, 제출 후 접수 여부 확인 요망",
       "documents": ""
@@ -6163,7 +6163,7 @@
       "period": "2026.12.28 ~ 2027.01.22",
       "deadline": "2027-01-22",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (certi@kitech.re.kr)",
       "documents": ""
@@ -6181,7 +6181,7 @@
       "period": "2026.12.30 ~ 2027.01.15",
       "deadline": "2027-01-15",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (고비즈코리아 누리집)",
       "documents": ""
@@ -6199,7 +6199,7 @@
       "period": "2026.12.30 ~ 2027.01.15",
       "deadline": "2027-01-15",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (고비즈코리아 홈페이지)",
       "documents": ""
@@ -6217,7 +6217,7 @@
       "period": "2026.12.28 ~ 2027.01.15",
       "deadline": "2027-01-15",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (KOTRA 홈페이지) - ① KOTRA 홈페이지 신청 및 ②원클릭 서비스 서류 제출(m.one-click.co.kr/#/kotra_kstar) ※ (중요) 반드시 ①과 ②를 모두 진행해야 하며, 필요 서류 누락 시 선정 제외 예정",
       "documents": ""
@@ -6235,7 +6235,7 @@
       "period": "2027.01.06 ~ 2027.01.21",
       "deadline": "2027-01-21",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (HRD4U)",
       "documents": ""
@@ -6253,7 +6253,7 @@
       "period": "2026.12.28 ~ 2027.01.21",
       "deadline": "2027-01-21",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 - 전통식품 마케팅 활성화 지원사업 담당자 : no1kjs@jif.re.kr - 농식품기업 통합마케팅 지원사업 담당자 : ynr123@jif.re.kr",
       "documents": ""
@@ -6271,7 +6271,7 @@
       "period": "2027.01.07 ~ 2027.02.01",
       "deadline": "2027-02-01",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (범부처통합연구지원시스템)",
       "documents": ""
@@ -6289,7 +6289,7 @@
       "period": "2026.12.28 ~ 2027.02.05",
       "deadline": "2027-02-05",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (movement325@khidi.or.kr) ※ 전자파일 제출 후 원본 1부를 우편 제출 요청할 수도 있음(필요 시 안내)",
       "documents": ""
@@ -6307,7 +6307,7 @@
       "period": "2027.01.07 ~ 2027.02.01",
       "deadline": "2027-02-01",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (범부처통합연구지원시스템)",
       "documents": ""
@@ -6325,7 +6325,7 @@
       "period": "2026.12.28 ~ 2027.01.15",
       "deadline": "2027-01-15",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (2027fashionkode@gmail.com) ※ 제출서류를 ZIP파일로 압축하여 첨부",
       "documents": ""
@@ -6343,7 +6343,7 @@
       "period": "2026.12.28 ~ 2027.01.11",
       "deadline": "2027-01-11",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "이메일 접수 (jslee1245@geri.re.kr) ※ 직인날인 스캔본 제출 ※ E-mail 송부 시 담당자 수취확인 필요",
       "documents": ""
@@ -6361,7 +6361,7 @@
       "period": "2026.12.28 ~ 2027.01.13",
       "deadline": "2027-01-13",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 또는 우편 접수 - 접수처 : (우 07590) 서울시 강서구 공항대로 379(등촌 3동 660-10) 한국해운조합 정책지원실 해운정책팀 ※ 다만, 우편접수는 접수마감일 18:00까지 도착분에 한하며, 전자우편(e-mail)으로는 접수 받지 않습니다.",
       "documents": ""
@@ -6379,7 +6379,7 @@
       "period": "2027.01.26 ~ 2027.02.10",
       "deadline": "2027-02-10",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "방문 및 이메일, 팩스 접수 - 접수처 : 농업기술센터 농촌진흥과(동단위), 읍ㆍ면 농업인상담소 - 이메일 : 사업담당자 별 이메일 상이, 공고문 참고 - 팩스 : 061-659-5844",
       "documents": ""
@@ -6397,9 +6397,27 @@
       "period": "2026.12.28 ~ 2027.01.04",
       "deadline": "2027-01-04",
       "posted": "",
-      "checked": "2026-12-29",
+      "checked": "2026-12-30",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수(부천산업진흥원)",
+      "documents": ""
+    },
+    {
+      "id": "korea:148978923",
+      "source": "korea",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978923",
+      "title": "경제성장 온기가 일자리와 소득으로…'국민일자리 프로젝트' 시동 단계상승 1",
+      "region": "전국",
+      "agency": "대한민국 정책브리핑",
+      "category": "정책발표",
+      "target": "원문 확인 필요",
+      "benefit": "나라 경제는 좋아졌다는데 내 살림은 여전히 팍팍하다는 국민들의 절박한 호소, 내 삶이 나아지지 못한다면 성장이 무슨 소용이냐라는 이 무거운 질문에 우리가 답해야 될 때가 됐습니다. - 정책브리핑 | 뉴스 | 정책뉴스",
+      "period": "미확인",
+      "deadline": "",
+      "posted": "",
+      "checked": "2026-12-30",
+      "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
+      "method": "",
       "documents": ""
     }
   ]
