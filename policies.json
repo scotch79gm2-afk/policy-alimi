@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01T07:43:45+09:00",
-  "attempted": "2027-01-01T07:43:45+09:00",
+  "updated": "2027-01-01T14:05:38+09:00",
+  "attempted": "2027-01-01T14:05:38+09:00",
   "logs": {
-    "korea": "2027-01-01T07:43:45+09:00 · 링크 40건 / 확인 20건 / 상세 실패 0건",
-    "biz": "2027-01-01T07:43:45+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
-    "baro": "2027-01-01T07:43:45+09:00 · 수집 실패: 허용 도메인 아님",
-    "changwon": "2027-01-01T07:43:45+09:00 · 수집 실패: 500 Server Error: Internal Server Error for url: https://eminwon.changwon.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?context=NTIS&homepage_pbs_yn=Y&jndinm=OfrNotAncmtEJB&method=selectOfrNotAncmtList&methodnm=",
-    "gyeongnam": "2027-01-01T07:43:45+09:00 · 수집 실패: robots.txt 확인 불가 HTTP 400",
-    "gov": "2027-01-01T07:43:45+09:00 · 수집 실패: robots.txt 수집 제한",
-    "sbiz": "2027-01-01T07:43:45+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
-    "work": "2027-01-01T07:43:45+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
+    "korea": "2027-01-01T14:05:38+09:00 · 링크 41건 / 확인 20건 / 상세 실패 0건",
+    "biz": "2027-01-01T14:05:38+09:00 · 링크 15건 / 확인 15건 / 상세 실패 0건",
+    "baro": "2027-01-01T14:05:38+09:00 · 수집 실패: HTTPSConnectionPool(host='welfare.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='welfare.gyeongnam.go.kr', port=443) at 0x7f98d3749610>, 'Con",
+    "changwon": "2027-01-01T14:05:38+09:00 · 수집 실패: HTTPSConnectionPool(host='eminwon.changwon.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eminwon.changwon.go.kr', port=443) at 0x7f98d3749d00>, 'Conne",
+    "gyeongnam": "2027-01-01T14:05:38+09:00 · 수집 실패: HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x7f98d3749670>, 'Conne",
+    "gov": "2027-01-01T14:05:38+09:00 · 수집 실패: robots.txt 수집 제한",
+    "sbiz": "2027-01-01T14:05:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요",
+    "work": "2027-01-01T14:05:38+09:00 · 수집 실패: 상세 링크 0건 · 구조/동적 화면 확인 필요"
   },
   "policies": [
     {
@@ -7354,6 +7354,60 @@
       "checked": "2027-01-01",
       "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
       "method": "온라인 접수 (충북 글로벌 마케팅 시스템)",
+      "documents": ""
+    },
+    {
+      "id": "korea:148979165",
+      "source": "korea",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979165",
+      "title": "휘발유 최고가격, 1월1일부로 해제…경유·등유는 현행 가격 유지",
+      "region": "전국",
+      "agency": "대한민국 정책브리핑",
+      "category": "정책발표",
+      "target": "원문 확인 필요",
+      "benefit": "1일부터 휘발유 최고가격제가 해제된다. 다만 화물차 운전자 등 생계형 소비와 겨울철 난방 수요에 직접적인 영향을 미치는 경유와 등유의 최고가격은 각각 리터당 1713원과 1320원 - 정책브리핑 | 뉴스 | 정책뉴스",
+      "period": "미확인",
+      "deadline": "",
+      "posted": "",
+      "checked": "2027-01-01",
+      "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
+      "method": "",
+      "documents": ""
+    },
+    {
+      "id": "korea:148979163",
+      "source": "korea",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979163",
+      "title": "이 대통령 \"함께 도약하는 K-성장 시대로…이제 민생 역전의 시간\" 단계상승 1",
+      "region": "전국",
+      "agency": "대한민국 정책브리핑",
+      "category": "정책발표",
+      "target": "원문 확인 필요",
+      "benefit": "이재명 대통령은 새해첫날인 1일 국민주권 정부의 새해 목표는 분명하다며 격차를 키우는 K자형 성장을 극복하고, 함께 도약하는 K-성장의 시대로 대전환하겠다고 밝혔다. 또 이제부터 - 정책브리핑 | 뉴스 | 정책뉴스",
+      "period": "미확인",
+      "deadline": "",
+      "posted": "",
+      "checked": "2027-01-01",
+      "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
+      "method": "",
+      "documents": ""
+    },
+    {
+      "id": "korea:148979153",
+      "source": "korea",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979153",
+      "title": "[정책 바로보기] 청년 취업난 심각…정부, 공공일자리만 늘린다? 2027.01.01 KTV",
+      "region": "전국",
+      "agency": "대한민국 정책브리핑",
+      "category": "정책발표",
+      "target": "원문 확인 필요",
+      "benefit": "최다희 앵커 Q. 청년 취업난 심각정부, 공공일자리만 늘린다? 청년들의 취업난이 심각한 상황에서 정부의 내년 일자리 대책이 또다시 단기 공공일자리 확대에 집중됐다는 언론 보도가 나 - 정책브리핑 | 뉴스 | 정책뉴스",
+      "period": "미확인",
+      "deadline": "",
+      "posted": "",
+      "checked": "2027-01-01",
+      "detailStatus": "상세 제목 확인 · 지원 조건은 원문 대조",
+      "method": "",
       "documents": ""
     }
   ]
